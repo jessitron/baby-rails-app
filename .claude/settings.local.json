@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(rails --version:*)",
+      "Bash(ruby --version:*)",
+      "Bash(gem --version:*)",
+      "Bash(gem install:*)"
+    ]
+  },
+  "disabledMcpjsonServers": [
+    "honeycomb"
+  ]
+}
